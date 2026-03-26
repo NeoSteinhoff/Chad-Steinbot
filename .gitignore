@@ -1,0 +1,6 @@
+# Secrets - NEVER commit to version control
+.secrets/
+*.env
+*.pem
+*.key
+credentials.*

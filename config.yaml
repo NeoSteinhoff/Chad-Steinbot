@@ -1,0 +1,7 @@
+channels:
+  telegram:
+    botToken: "8609524038:AAGEZfd0CHqdhySGR6JDIuppX-uERcEgdxY"
+    groups:
+      - id: 3812745267
+        requireMentions: false
+        allowAll: true
